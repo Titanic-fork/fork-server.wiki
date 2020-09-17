@@ -1,0 +1,1 @@
+- [도메인 설계 및 엔티티 분석](https://github.com/Titanic-fork/fork-server/issues/8)
