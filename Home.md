@@ -1,1 +1,2 @@
 - [도메인 설계 및 엔티티 분석](https://github.com/Titanic-fork/fork-server/issues/8)
+- [배포 히스토리](https://github.com/Titanic-fork/fork-server/wiki/%EB%B0%B0%ED%8F%AC-%ED%9E%88%EC%8A%A4%ED%86%A0%EB%A6%AC)
